@@ -6,8 +6,4 @@
 !/README.pi-repo.md
 !/agent/
 /agent/*
-!/agent/extensions/
-/agent/extensions/*
-!/agent/extensions/dev-environment.ts
-!/agent/dev-environment/
 !/agent/settings.json

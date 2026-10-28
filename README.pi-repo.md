@@ -15,14 +15,11 @@
 - worktree 模式：容器挂载临时 `git worktree` 而非项目根，试验在旁路树进行，diff 审查后再合并（详见 agent/dev-environment/README.md 的 Roadmap）
 - Obsidian 插件项目试点 `/dev-init`
 
-### 迁出阶段（频繁迭代/上测试时触发）
+### 迁出阶段（已完成 2026-10-28）
 
-搬家清单：
-- `mkdir ~/Work/pi-dev-environment && git init`
-- 迁移 `dev-environment.ts` + `dev-environment/{Containerfile, start-dev-environment.sh, README.md}`
-- `EXTENSION_ROOT = join(getAgentDir(), "dev-environment")` → `import.meta.dirname`（构建上下文随包走）
-- settings.json packages 加 `"../../Work/pi-dev-environment"`（nerdfont-unescape 同款模式）
-- ~/.pi/.gitignore 删两条白名单，~/.pi 仓库 `git rm` 记录
+dev-environment 已迁至 `~/Work/pi-dev-environment`（独立 git 仓库，首提 b056145），
+本仓库不再跟踪其文件；`agent/settings.json` 的 packages 以路径引用。
+后续迭代与路线图以该仓库的 AGENTS.md / README.md 为准。
 
 ### 开源准备（与搬家无依赖，可提前做）
 
