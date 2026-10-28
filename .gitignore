@@ -2,6 +2,7 @@
 # Everything else (auth, sessions, caches, npm packages, skills) stays out.
 /*
 !/.gitignore
+!/AGENTS.md
 !/README.pi-repo.md
 !/agent/
 /agent/*
