@@ -1,0 +1,12 @@
+# Track only curated configuration by allowlist.
+# Everything else (auth, sessions, caches, npm packages, skills) stays out.
+/*
+!/.gitignore
+!/README.pi-repo.md
+!/agent/
+/agent/*
+!/agent/extensions/
+/agent/extensions/*
+!/agent/extensions/dev-environment.ts
+!/agent/dev-environment/
+!/agent/settings.json
