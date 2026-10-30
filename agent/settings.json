@@ -16,7 +16,11 @@
     "npm:pi-quote-picker",
     "npm:@plannotator/pi-extension",
     "../../Work/pi-nerdfont-unescape",
-    "../../Work/pi-dev-environment"
+    "../../Work/pi-dev-environment",
+    "../../Work/pi-task-status",
+    "../../Work/pi-quote-blocks",
+    "../../Work/pi-copy-reply",
+    "../../Work/pi-session-topics"
   ],
   "defaultThinkingLevel": "max",
   "defaultProjectTrust": "ask",
