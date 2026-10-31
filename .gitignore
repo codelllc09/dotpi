@@ -7,3 +7,6 @@
 !/agent/
 /agent/*
 !/agent/settings.json
+!/agent/extensions/
+/agent/extensions/*
+!/agent/extensions/write-guard.ts
