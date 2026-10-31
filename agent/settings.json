@@ -16,7 +16,7 @@
     "npm:@plannotator/pi-extension",
     "../../Work/pi-nerdfont-unescape",
     "../../Work/pi-dev-environment",
-    "../../Work/pi-task-status",
+    "../../Work/pi-taskwatcher",
     "../../Work/pi-quote-blocks",
     "../../Work/pi-copy-reply",
     "../../Work/pi-session-topics"
