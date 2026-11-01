@@ -21,8 +21,8 @@
     "npm:pi-copy-reply",
     "npm:pi-session-topics",
     "npm:@agent-sh/computer-use-linux",
-    "../../Work/pi-look",
-    "../../Work/pi-hear"
+    "npm:pi-look",
+    "npm:pi-hear"
   ],
   "defaultThinkingLevel": "max",
   "defaultProjectTrust": "ask",
