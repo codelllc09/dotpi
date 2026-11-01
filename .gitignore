@@ -31,3 +31,4 @@
 !/agent/skills/imagegen/scripts/
 /agent/skills/imagegen/scripts/*
 !/agent/skills/imagegen/scripts/generate.py
+!/agent/scripts/audit-privacy.py
