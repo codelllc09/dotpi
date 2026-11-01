@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# ssh-run — password-authenticated ssh for agent ops; secrets never in context.
+# Usage: ssh-run <host> <command...>
+#
+# Password source (first hit wins):
+#   1. GNOME keyring: secret-tool lookup application pi-ssh host <host>
+#   2. file: ~/.ssh/pass/<host>.pass (must be chmod 400, refused otherwise)
+#
+# Store a secret yourself (interactive — never route the password through
+# the agent / shell history):
+#   secret-tool store --label="pi-ssh <host>" application pi-ssh host <host>
+#
+# Threat model: password never enters argv (ps-safe via SSHPASS env), never
+# enters conversation context. This is "the agent never SEES it", not a hard
+# boundary against a malicious same-user process — for that, install a key
+# through this channel and retire the password entirely.
+# NOTE (learned the hard way, 2026-11-01): `secret-tool search` PRINTS the
+# secret — agents must never run it in-session; use `ssh-run` only.
+# Lookup without printing: secret-tool lookup application pi-ssh host <host>
+#
+# Bootstrap-to-key (the intended lifecycle):
+#   ssh-run <host> 'mkdir -p ~/.ssh && chmod 700 ~/.ssh && echo "<pubkey>" >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys'
+#   ssh -o BatchMode=yes <host> echo ok     # verify
+#   secret-tool remove application pi-ssh host <host>   # burn the channel
+set -euo pipefail
+
+host="${1:?usage: ssh-run <host> <command...>}"; shift
+[ "$#" -ge 1 ] || { echo "ssh-run: a command is required (no interactive mode)" >&2; exit 1; }
+
+pass=""
+if command -v secret-tool >/dev/null 2>&1; then
+	pass="$(secret-tool lookup application pi-ssh host "$host" 2>/dev/null || true)"
+fi
+if [ -z "$pass" ]; then
+	f="$HOME/.ssh/pass/$host.pass"
+	if [ -f "$f" ]; then
+		[ "$(stat -c %a "$f")" = "400" ] || { echo "ssh-run: refusing $f (must be chmod 400)" >&2; exit 2; }
+		pass="$(cat "$f")"
+	fi
+fi
+if [ -z "$pass" ]; then
+	echo "ssh-run: no secret for '$host'. Store it yourself, interactively:
+  secret-tool store --label=\"pi-ssh $host\" application pi-ssh host $host" >&2
+	exit 3
+fi
+
+# ClearAllForwardings: ssh config may carry ReverseForward tunnels (e.g. a host
+# borrows this machine's proxy) whose remote bind collides with an already
+# running tunnel — ExitOnForwardFailure would kill every helper call.
+SSHPASS="$pass" exec sshpass -e ssh -o ClearAllForwardings=yes "$host" "$@"

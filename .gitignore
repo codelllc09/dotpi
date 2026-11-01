@@ -7,6 +7,27 @@
 !/agent/
 /agent/*
 !/agent/settings.json
+!/agent/AGENTS.md
 !/agent/extensions/
 /agent/extensions/*
 !/agent/extensions/write-guard.ts
+
+# ── portable asset skeletons (2026-11-01) ──
+!/agent/scripts/
+/agent/scripts/*
+!/agent/scripts/ssh-run
+!/agent/scripts/task_status.py
+!/agent/skills/
+/agent/skills/*
+!/agent/skills/SOURCES.md
+!/agent/skills/fleet/
+/agent/skills/fleet/*
+!/agent/skills/fleet/SKILL.md
+!/agent/skills/fleet/fleet.example.json
+!/agent/skills/imagegen/
+/agent/skills/imagegen/*
+!/agent/skills/imagegen/SKILL.md
+!/agent/skills/imagegen/config.example.json
+!/agent/skills/imagegen/scripts/
+/agent/skills/imagegen/scripts/*
+!/agent/skills/imagegen/scripts/generate.py

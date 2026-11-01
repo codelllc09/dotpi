@@ -19,7 +19,10 @@
     "../../Work/pi-taskwatcher",
     "../../Work/pi-quote-blocks",
     "../../Work/pi-copy-reply",
-    "../../Work/pi-session-topics"
+    "../../Work/pi-session-topics",
+    "npm:@agent-sh/computer-use-linux",
+    "../../Work/pi-look",
+    "../../Work/pi-hear"
   ],
   "defaultThinkingLevel": "max",
   "defaultProjectTrust": "ask",
