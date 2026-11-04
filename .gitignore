@@ -11,6 +11,9 @@
 !/agent/extensions/
 /agent/extensions/*
 !/agent/extensions/write-guard.ts
+!/agent/bin/
+/agent/bin/*
+!/agent/bin/pi-extedit
 
 # ── portable asset skeletons (2026-11-01) ──
 !/agent/scripts/
