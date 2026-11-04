@@ -1,0 +1,30 @@
+#!/bin/sh
+# pi Ctrl+G 外部编辑器包装：
+#   在 pi 所在窗格的右侧开一个 WezTerm 分屏运行 nvim，
+#   阻塞等待编辑结束，把 nvim 的退出码原样传回 pi。
+#   左侧窗格保留 pi 的对话内容，编辑期间可对照参考。
+set -eu
+
+file=${1:?usage: pi-extedit <file>}
+sentinel=$(mktemp /tmp/pi-extedit.XXXXXX)
+rm -f "$sentinel"
+
+# 右侧 45% 宽分屏；nvim 退出码写入 sentinel
+pane=$(wezterm cli split-pane --right --percent 45 -- sh -c '
+  nvim -- "$1"
+  echo $? >"$2"
+' _ "$file" "$sentinel")
+
+while :; do
+  if [ -f "$sentinel" ]; then
+    code=$(cat "$sentinel")
+    rm -f "$sentinel"
+    exit "$code"
+  fi
+  # 分屏被手动关掉（没经过 :wq/:q）：视作取消，退出码 1，pi 保持输入不变
+  if ! wezterm cli list --format json 2>/dev/null |
+      jq -e --argjson p "$pane" 'map(.pane_id) | index($p)' >/dev/null 2>&1; then
+    exit 1
+  fi
+  sleep 0.1
+done
