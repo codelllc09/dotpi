@@ -10,7 +10,6 @@
   "packages": [
     "npm:pi-web-access",
     "npm:pi-mcp-adapter",
-    "npm:@kcurtet/pi-image-preview",
     "npm:pi-cc-extensions",
     "npm:@narumitw/pi-usage",
     "npm:@plannotator/pi-extension",
@@ -22,9 +21,11 @@
     "npm:pi-look",
     "npm:pi-hear",
     "npm:pi-taskwatcher",
-    "npm:pi-cc-steer"
+    "npm:pi-cc-steer",
+    "npm:pi-image-paste-cards"
   ],
   "steeringMode": "all",
+  "followUpMode": "all",
   "showHardwareCursor": true,
   "externalEditor": "/home/<user>/.pi/agent/bin/pi-extedit",
   "defaultThinkingLevel": "max",
@@ -42,7 +43,7 @@
     "-builtin:mcp"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.46.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
     "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.69.2"
   }
