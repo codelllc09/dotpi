@@ -18,19 +18,3 @@
 
 - 中央环境（跨项目/非项目临时用）：`~/.virtualenvs/main` ，基于 uv 托管解释器构建，勿删，勿用系统 python 重建;
 - 项目环境：用 uv 管理；
-
-## Git 提交
-
-提交信息双语，英文在前、中文在后：
-
-```
-<English subject line>
-
-<中文摘要>
-```
-
-## ~/.pi 仓库
-
-- 白名单式 git 仓库，`.gitignore` 默认忽略一切，要跟踪新文件需追加 `!` 规则；
-- `agent/extensions/` 下的文件会被所有 pi 会话自动加载，改动后需语法检查
-  （`npx esbuild <file>.ts --outfile=/dev/null`）再提交；
