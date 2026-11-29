@@ -9,7 +9,7 @@
 !/agent/AGENTS.md
 !/agent/extensions/
 /agent/extensions/*
-!/agent/extensions/write-guard.ts
+!/agent/extensions/ant-ling-decision.ts
 !/agent/bin/
 /agent/bin/*
 !/agent/bin/pi-extedit
@@ -34,3 +34,6 @@
 /agent/skills/imagegen/scripts/*
 !/agent/skills/imagegen/scripts/generate.py
 !/agent/scripts/audit-privacy.py
+!/agent/keybindings.json
+!/agent/mcp-adapter.json
+!/agent/models.example.json

@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.7.0",
   "theme": "dark",
   "defaultProvider": "zai-coding-cn",
   "defaultModel": "glm-5.4",
@@ -16,7 +16,6 @@
     "npm:pi-copy-reply",
     "npm:pi-session-topics",
     "npm:@agent-sh/computer-use-linux",
-    "npm:pi-taskwatcher",
     "npm:pi-cc-steer",
     {
       "source": "npm:pi-subagents",
@@ -27,12 +26,15 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:cc-safety-net",
     "../../Work/pi-extensions/packages/pi-img-paste",
-    "npm:pi-transcribe"
+    "../../Work/pi-extensions/packages/pi-stderr-guard",
+    "../../Work/pi-extensions/packages/pi-write-guard",
+    "npm:pi-transcribe",
+    "npm:pi-taskwatcher"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
   "showHardwareCursor": true,
-  "externalEditor": "/home/<user>/.pi/agent/bin/pi-extedit",
+  "externalEditor": "pi-extedit",
   "defaultThinkingLevel": "max",
   "defaultProjectTrust": "ask",
   "compaction": {
@@ -61,7 +63,8 @@
     "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.6.1",
     "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.23",
     "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.5",
-    "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0"
-  },
-  "deviceId": "<device-id-redacted>"
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0",
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-stderr-guard\",\"scope\":\"user\"}": "0.1.0",
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-write-guard\",\"scope\":\"user\"}": "0.1.0"
+  }
 }

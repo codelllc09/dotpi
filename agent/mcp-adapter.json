@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.84"
+      ],
+      "requestTimeoutMs": 30000
+    },
+    "anki": {
+      "url": "http://127.0.0.1:3141",
+      "requestTimeoutMs": 30000
+    }
+  },
+  "settings": {
+    "projectServers": "allow",
+    "semanticSearch": {
+      "model": "ant-ling/lingdt-decision-1.1-4b"
+    }
+  }
+}
