@@ -37,3 +37,10 @@
 !/agent/keybindings.json
 !/agent/mcp-adapter.json
 !/agent/models.example.json
+
+# npm 包版本锚：pi 启动时按 lock 安装；勿用 pi update --extensions（强制 @latest 并改写 lock）
+!/agent/npm/
+/agent/npm/*
+!/agent/npm/.gitignore
+!/agent/npm/package.json
+!/agent/npm/package-lock.json
