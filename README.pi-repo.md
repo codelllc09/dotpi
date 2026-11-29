@@ -25,12 +25,13 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 1. `git clone <url> ~/.pi`
 2. `cp ~/.pi/agent/models.example.json ~/.pi/agent/models.json`，填入 apiKey
 3. `pi auth login` 登录各 provider
-4. 启动一次 pi：按 `agent/npm/package-lock.json` 安装 settings 里的 npm 包。
-   **勿用 `pi update --extensions`**——它对未钉版本的包强制 `@latest` 并改写 lock；有意升级后重新提交 `agent/npm/package.json` 与 `package-lock.json`
+4. `git clone https://github.com/codelllc09/pi-extensions.git ~/Work/pi-extensions`
+   3 个 private 包由 `packages/` 相对路径直接加载；没有该仓库则删去 settings.json 对应三项
 5. `git clone https://github.com/codelllc09/skills.git ~/Work/skills && bash ~/Work/skills/install.sh`
    装 13 个 skill 到 `~/.agents/skills`；`tui-test` 的 tag 取自本机 `tui-test --version`，先装该 CLI 再跑
-6. `git clone https://github.com/codelllc09/pi-extensions.git ~/Work/pi-extensions`
-   `packages` 里三个本地包指向此处；没有则删去对应三项
+6. 启动一次 pi：按 `agent/npm/package-lock.json` 安装 settings 里的 14 个 npm 包。
+   包清单的维护入口是 pi-extensions 的 `install-these-pkgs.sh`（自家 8 个）与 `install-recommended-pkgs.sh`（第三方 9 个），二者经 `pi install` 写入 settings.json。
+   **勿用 `pi update --extensions`**——它对未钉版本的包强制 `@latest` 并改写 lock；有意升级后重新提交 `agent/npm/package.json` 与 `package-lock.json`
 7. `ln -s "$HOME/.pi/agent/bin/pi-extedit" ~/.local/bin/`
    `externalEditor` 以裸命令名查找；Linux 下 pi 不经 shell 启动，`~` 不展开，需 `~/.local/bin` 在 PATH
 
