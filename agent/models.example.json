@@ -8,48 +8,7 @@
         {
           "id": "example-model",
           "name": "Example Model",
-          "contextWindow": 1050000,
-          "maxTokens": 128000,
-          "input": [
-            "text",
-            "image"
-          ],
-          "reasoning": true,
-          "cost": {
-            "input": 1.0,
-            "output": 5.0,
-            "cacheRead": 0.1,
-            "cacheWrite": 1.25
-          }
-        },
-        {
-          "id": "example-model-2",
-          "name": "Example Model 2",
-          "contextWindow": 1050000,
-          "maxTokens": 128000,
-          "input": [
-            "text",
-            "image"
-          ],
-          "reasoning": true,
-          "cost": {
-            "input": 0.2,
-            "output": 1.0,
-            "cacheRead": 0.02,
-            "cacheWrite": 0.25
-          }
-        }
-      ]
-    },
-    "example-provider-anthropic": {
-      "baseUrl": "https://api.example.com/anthropic/v1",
-      "api": "anthropic-messages",
-      "apiKey": "<REPLACE_WITH_YOUR_API_KEY>",
-      "models": [
-        {
-          "id": "example-model-3",
-          "name": "Example Model 3",
-          "contextWindow": 1000000,
+          "contextWindow": 128000,
           "maxTokens": 8192,
           "input": [
             "text",
@@ -57,44 +16,10 @@
           ],
           "reasoning": true,
           "cost": {
-            "input": 2.8,
-            "output": 14.0,
-            "cacheRead": 0.07,
-            "cacheWrite": 3.5
-          }
-        },
-        {
-          "id": "example-model-4",
-          "name": "Example Model 4",
-          "contextWindow": 1000000,
-          "maxTokens": 8192,
-          "input": [
-            "text",
-            "image"
-          ],
-          "reasoning": true,
-          "cost": {
-            "input": 1.12,
-            "output": 5.6,
-            "cacheRead": 0.056,
-            "cacheWrite": 1.4
-          }
-        },
-        {
-          "id": "example-model-5",
-          "name": "Example Model 5",
-          "contextWindow": 1000000,
-          "maxTokens": 8192,
-          "input": [
-            "text",
-            "image"
-          ],
-          "reasoning": true,
-          "cost": {
-            "input": 0.56,
-            "output": 2.8,
-            "cacheRead": 0.056,
-            "cacheWrite": 0.7
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
           }
         }
       ]
