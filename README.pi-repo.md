@@ -18,7 +18,6 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 | `agent/scripts/task_status.py` | 任务进度条写入器 |
 | `agent/scripts/audit-privacy.py` | push 前隐私审计 |
 
-永不入库：`auth.json`、`models.json`、`trust.json`、`sessions/`、`status/`、`npm/node_modules/`、各类缓存。
 
 ## 新设备复现
 
