@@ -9,6 +9,7 @@
     "pi-cc-extensions": "^1.0.23",
     "pi-cc-steer": "^0.1.10",
     "pi-copy-reply": "^0.4.2",
+    "pi-img-paste": "^0.1.0",
     "pi-mcp-adapter": "^7.0.1",
     "pi-quote-blocks": "^0.2.3",
     "pi-session-topics": "^0.1.4",
