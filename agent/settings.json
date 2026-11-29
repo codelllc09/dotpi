@@ -25,7 +25,7 @@
     },
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:cc-safety-net",
-    "../../Work/pi-extensions/packages/pi-img-paste",
+    "npm:pi-img-paste",
     "../../Work/pi-extensions/packages/pi-stderr-guard",
     "../../Work/pi-extensions/packages/pi-write-guard",
     "npm:pi-transcribe",
