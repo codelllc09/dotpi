@@ -11,22 +11,28 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 | `agent/keybindings.json` | 快捷键 |
 | `agent/mcp-adapter.json` | MCP 服务器（playwright、anki） |
 | `agent/models.example.json` | 自定义 provider 模板；真实 `models.json` 含 apiKey，不入库 |
+| `agent/npm/package.json` + `package-lock.json` | npm 包版本锚，pi 启动时按此安装 |
 | `agent/extensions/ant-ling-decision.ts` | 凭据走 `pi auth login` |
 | `agent/bin/pi-extedit` | Ctrl+G 外部编辑器：WezTerm 右侧分屏开 nvim |
 | `agent/scripts/ssh-run` | 密码走 keyring 的 ssh 包装 |
 | `agent/scripts/task_status.py` | 任务进度条写入器 |
 | `agent/scripts/audit-privacy.py` | push 前隐私审计 |
 
-永不入库：`auth.json`、`models.json`、`trust.json`、`sessions/`、`status/`、`npm/`、各类缓存。
+永不入库：`auth.json`、`models.json`、`trust.json`、`sessions/`、`status/`、`npm/node_modules/`、各类缓存。
 
 ## 新设备复现
 
 1. `git clone <url> ~/.pi`
 2. `cp ~/.pi/agent/models.example.json ~/.pi/agent/models.json`，填入 apiKey
 3. `pi auth login` 登录各 provider
-4. `ln -s "$HOME/.pi/agent/bin/pi-extedit" ~/.local/bin/`
-   （`externalEditor` 以裸命令名查找；Linux 下 pi 不经 shell 启动，`~` 不展开，需 `~/.local/bin` 在 PATH）
-5. `packages` 里三个本地包指向 `~/Work/pi-extensions/packages/`；没有该仓库则删去对应三项
+4. 启动一次 pi：按 `agent/npm/package-lock.json` 安装 settings 里的 npm 包。
+   **勿用 `pi update --extensions`**——它对未钉版本的包强制 `@latest` 并改写 lock；有意升级后重新提交 `agent/npm/package.json` 与 `package-lock.json`
+5. `git clone https://github.com/codelllc09/skills.git ~/Work/skills && bash ~/Work/skills/install.sh`
+   装 13 个 skill 到 `~/.agents/skills`；`tui-test` 的 tag 取自本机 `tui-test --version`，先装该 CLI 再跑
+6. `git clone https://github.com/codelllc09/pi-extensions.git ~/Work/pi-extensions`
+   `packages` 里三个本地包指向此处；没有则删去对应三项
+7. `ln -s "$HOME/.pi/agent/bin/pi-extedit" ~/.local/bin/`
+   `externalEditor` 以裸命令名查找；Linux 下 pi 不经 shell 启动，`~` 不展开，需 `~/.local/bin` 在 PATH
 
 ## 新增跟踪文件
 
