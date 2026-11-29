@@ -1,29 +1,33 @@
-# ~/.pi 版本控制
+# ~/.pi 配置仓库
 
-这个仓库只跟踪白名单里的文件（见 `.gitignore`）：
+pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名单内的文件，其余一律忽略。
 
-- `agent/extensions/dev-environment.ts` — 本机编辑/容器验证扩展
-- `agent/dev-environment/` — Containerfile、启动脚本、README
-- `agent/settings.json` — 全局设置（无密钥；auth.json 永不入库）
+## 跟踪内容
 
-其余（auth、sessions、npm 包、缓存、skills）一律忽略。要跟踪新文件，在 `.gitignore` 末尾加对应 `!` 规则。
+| 文件 | 说明 |
+|---|---|
+| `agent/settings.json` | 全局设置；不含密钥、设备 ID、绝对路径 |
+| `agent/AGENTS.md` | 全局约定 |
+| `agent/keybindings.json` | 快捷键 |
+| `agent/mcp-adapter.json` | MCP 服务器（playwright、anki） |
+| `agent/models.example.json` | 自定义 provider 模板；真实 `models.json` 含 apiKey，不入库 |
+| `agent/extensions/ant-ling-decision.ts` | 凭据走 `pi auth login` |
+| `agent/bin/pi-extedit` | Ctrl+G 外部编辑器：WezTerm 右侧分屏开 nvim |
+| `agent/scripts/ssh-run` | 密码走 keyring 的 ssh 包装 |
+| `agent/scripts/task_status.py` | 任务进度条写入器 |
+| `agent/scripts/audit-privacy.py` | push 前隐私审计 |
 
-## 当前未完成事项（Roadmap）
+永不入库：`auth.json`、`models.json`、`trust.json`、`sessions/`、`status/`、`npm/`、各类缓存。
 
-### 迭代阶段（试点后）
+## 新设备复现
 
-- worktree 模式：容器挂载临时 `git worktree` 而非项目根，试验在旁路树进行，diff 审查后再合并（详见 agent/dev-environment/README.md 的 Roadmap）
-- Obsidian 插件项目试点 `/dev-init`
+1. `git clone <url> ~/.pi`
+2. `cp ~/.pi/agent/models.example.json ~/.pi/agent/models.json`，填入 apiKey
+3. `pi auth login` 登录各 provider
+4. `ln -s "$HOME/.pi/agent/bin/pi-extedit" ~/.local/bin/`
+   （`externalEditor` 以裸命令名查找；Linux 下 pi 不经 shell 启动，`~` 不展开，需 `~/.local/bin` 在 PATH）
+5. `packages` 里三个本地包指向 `~/Work/pi-extensions/packages/`；没有该仓库则删去对应三项
 
-### 迁出阶段（已完成 2026-10-28）
+## 新增跟踪文件
 
-dev-environment 已迁至 `~/Work/pi-dev-environment`（独立 git 仓库，首提 b056145），
-本仓库不再跟踪其文件；`agent/settings.json` 的 packages 以路径引用。
-后续迭代与路线图以该仓库的 AGENTS.md / README.md 为准。
-
-### 开源准备（与搬家无依赖，可提前做）
-
-- Containerfile：中科大镜像源改 `ARG` 构建参数，默认 Debian 官方源
-- 纯函数抽离：`canRunOnHost` / `isBlockedReleaseCommand` / `isolatedPaths` / `containerCwd` / `isolatedVolumeName` → `routing.ts`，配 vitest；绕过手法（`$()`、`env` 前缀、`sed -i`、`find -delete`、`tee`）逐一写成用例
-- package.json + pi manifest（`pi install npm:`）+ LICENSE（MIT）
-- README 重构：英文 `README.md` 为正式版 + `README.zh-CN.md`，顶部语言徽章互链
+在 `.gitignore` 末尾加 `!` 规则；提交前跑 `python3 agent/scripts/audit-privacy.py --ids <本机用户名>`。
