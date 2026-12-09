@@ -1,8 +1,8 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "theme": "dark",
-  "defaultProvider": "zai-coding-cn",
-  "defaultModel": "glm-5.4",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
   "markdown": {
     "codeBlockIndent": "   "
   },
@@ -12,7 +12,6 @@
     "npm:pi-mcp-adapter",
     "npm:pi-cc-extensions",
     "npm:@narumitw/pi-usage",
-    "npm:pi-quote-blocks",
     "npm:pi-copy-reply",
     "npm:pi-session-topics",
     "npm:@agent-sh/computer-use-linux",
@@ -28,8 +27,10 @@
     "npm:pi-img-paste",
     "../../Work/pi-extensions/packages/pi-stderr-guard",
     "../../Work/pi-extensions/packages/pi-write-guard",
-    "npm:pi-transcribe",
-    "npm:pi-taskwatcher"
+    "../../Work/pi-extensions/packages/pi-transcribe",
+    "npm:pi-taskwatcher",
+    "npm:pi-ide-context",
+    "npm:pi-quote-blocks"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -55,16 +56,17 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.70.4",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.1",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.2",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-model-judge\",\"scope\":\"user\"}": "5.0.0",
     "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.6.1",
-    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.24",
+    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.25",
     "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.5",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-stderr-guard\",\"scope\":\"user\"}": "0.1.0",
-    "{\"source\":\"../../Work/pi-extensions/packages/pi-write-guard\",\"scope\":\"user\"}": "0.1.0"
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-write-guard\",\"scope\":\"user\"}": "0.1.0",
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-quote-blocks\",\"scope\":\"user\"}": "0.2.4"
   }
 }
