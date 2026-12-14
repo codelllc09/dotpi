@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "dark",
   "defaultProvider": "deepseek",
   "defaultModel": "deepseek-flash",
@@ -14,7 +14,6 @@
     "npm:@narumitw/pi-usage",
     "npm:pi-copy-reply",
     "npm:pi-session-topics",
-    "npm:@agent-sh/computer-use-linux",
     "npm:pi-cc-steer",
     {
       "source": "npm:pi-subagents",
@@ -24,13 +23,14 @@
     },
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:cc-safety-net",
-    "npm:pi-img-paste",
     "../../Work/pi-extensions/packages/pi-stderr-guard",
     "../../Work/pi-extensions/packages/pi-write-guard",
     "../../Work/pi-extensions/packages/pi-transcribe",
     "npm:pi-taskwatcher",
     "npm:pi-ide-context",
-    "npm:pi-quote-blocks"
+    "npm:pi-quote-blocks",
+    "npm:pi-img-paste",
+    "npm:@avifen/computer-use-linux"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -62,11 +62,12 @@
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-model-judge\",\"scope\":\"user\"}": "5.0.0",
     "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.6.1",
-    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.25",
+    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.26",
     "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.5",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-stderr-guard\",\"scope\":\"user\"}": "0.1.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-write-guard\",\"scope\":\"user\"}": "0.1.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-quote-blocks\",\"scope\":\"user\"}": "0.2.4"
-  }
+  },
+  "radiusIntroShown": true
 }
