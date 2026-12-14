@@ -3,5 +3,6 @@
 	"app.session.tree": "alt+t",
 	"app.session.new": "alt+n",
 	"app.session.resume": "alt+r",
-	"app.session.fork": "alt+shift+f"
+	"app.session.fork": "alt+shift+f",
+	"app.exit": []
 }
