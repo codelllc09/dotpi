@@ -2,9 +2,9 @@
   "name": "pi-extensions",
   "private": true,
   "dependencies": {
-    "@avifen/computer-use-linux": "^0.7.68",
+    "@avifen/computer-use-linux": "^0.7.71",
     "@juicesharp/rpiv-ask-user-question": "^2.16.0",
-    "@narumitw/pi-usage": "^0.71.1",
+    "@narumitw/pi-usage": "^0.71.3",
     "cc-safety-net": "^2.9.6",
     "pi-cc-extensions": "^1.0.26",
     "pi-cc-steer": "^0.1.10",
