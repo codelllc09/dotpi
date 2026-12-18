@@ -7,10 +7,6 @@
         "@playwright/mcp@0.0.84"
       ],
       "requestTimeoutMs": 30000
-    },
-    "anki": {
-      "url": "http://127.0.0.1:3141",
-      "requestTimeoutMs": 30000
     }
   },
   "settings": {
