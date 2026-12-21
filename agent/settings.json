@@ -8,7 +8,7 @@
   "markdown": {
     "codeBlockIndent": "   "
   },
-  "hideThinkingBlock": true,
+  "hideThinkingBlock": false,
   "packages": [
     "npm:pi-web-access",
     "npm:pi-mcp-adapter",
@@ -31,7 +31,9 @@
     "npm:pi-ide-context",
     "npm:pi-quote-blocks",
     "npm:pi-img-paste",
-    "npm:@avifen/computer-use-linux"
+    "npm:@avifen/computer-use-linux",
+    "../../Work/pi-extensions/packages/pi-audio-input",
+    "npm:@howaboua/pi-live-voice"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -56,9 +58,9 @@
     "+codemode"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.3",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.4",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.2",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
