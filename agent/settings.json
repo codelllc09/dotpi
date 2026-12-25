@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.11.0",
   "theme": "dark",
   "//defaultProvider": "deepseek",
   "//defaultModel": "deepseek-flash",
@@ -28,12 +28,12 @@
     "../../Work/pi-extensions/packages/pi-stderr-guard",
     "../../Work/pi-extensions/packages/pi-write-guard",
     "npm:pi-taskwatcher",
-    "npm:pi-ide-context",
     "npm:pi-quote-blocks",
     "npm:pi-img-paste",
     "npm:@avifen/computer-use-linux",
     "../../Work/pi-extensions/packages/pi-audio-input",
-    "npm:@howaboua/pi-live-voice"
+    "npm:@howaboua/pi-live-voice",
+    "npm:pi-session-switch"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -60,9 +60,9 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.4",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.72.1",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.2",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-model-judge\",\"scope\":\"user\"}": "5.0.0",
     "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.6.1",
