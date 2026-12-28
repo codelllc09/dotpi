@@ -23,7 +23,6 @@
     },
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:cc-safety-net",
-    "../../Work/pi-extensions/packages/pi-stderr-guard",
     "npm:pi-taskwatcher",
     "npm:pi-quote-blocks",
     "npm:pi-img-paste",
@@ -67,7 +66,6 @@
     "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.28",
     "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.5",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0",
-    "{\"source\":\"../../Work/pi-extensions/packages/pi-stderr-guard\",\"scope\":\"user\"}": "0.2.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-quote-blocks\",\"scope\":\"user\"}": "0.2.4",
     "{\"source\":\"npm:pi-artifact-cards\",\"scope\":\"user\"}": "0.1.0"
   },

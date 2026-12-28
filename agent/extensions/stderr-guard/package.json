@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "check:arch": "depcruise index.ts --output-type err",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "dependency-cruiser": "18.9.0",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7",
+    "@types/node": "26.6.11"
+  }
+}
