@@ -4,7 +4,11 @@
       "command": "npx",
       "args": [
         "-y",
-        "@playwright/mcp@0.0.84"
+        "@playwright/mcp@0.0.88",
+        "--headless",
+        "--isolated",
+        "--caps=storage",
+        "--storage-state=${HOME}/.config/pi/playwright-auth/storage.json"
       ],
       "requestTimeoutMs": 30000
     }
