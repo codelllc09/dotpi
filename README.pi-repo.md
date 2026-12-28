@@ -12,6 +12,7 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 | `agent/mcp-adapter.json` | MCP 服务器（playwright、anki） |
 | `agent/models.example.json` | 自定义 provider 模板；真实 `models.json` 含 apiKey，不入库 |
 | `agent/npm/package.json` + `package-lock.json` | npm 包版本锚，pi 启动时按此安装 |
+| [`agent/extensions/write-guard/`](agent/extensions/write-guard/docs/README.zh-CN.md) | 自动加载，防止覆盖未读或已变更的文件 |
 | `agent/extensions/ant-ling-decision.ts` | 凭据走 `pi auth login` |
 | `agent/bin/pi-extedit` | Ctrl+G 外部编辑器：WezTerm 右侧分屏开 nvim |
 | `agent/scripts/ssh-run` | 密码走 keyring 的 ssh 包装 |
@@ -25,7 +26,7 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 2. `cp ~/.pi/agent/models.example.json ~/.pi/agent/models.json`，填入 apiKey
 3. `pi auth login` 登录各 provider
 4. `git clone https://github.com/codelllc09/pi-extensions.git ~/Work/pi-extensions`
-   3 个 private 包由 `packages/` 相对路径直接加载；没有该仓库则删去 settings.json 对应三项
+   本地包按 `settings.json` 中的相对路径加载；没有该仓库时移除对应条目
 5. `git clone https://github.com/codelllc09/skills.git ~/Work/skills && bash ~/Work/skills/install.sh`
    装 13 个 skill 到 `~/.agents/skills`；`tui-test` 的 tag 取自本机 `tui-test --version`，先装该 CLI 再跑
 6. `bash ~/Work/pi-extensions/install-these-pkgs.sh && bash ~/Work/pi-extensions/install-recommended-pkgs.sh`
