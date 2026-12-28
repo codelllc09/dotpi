@@ -30,7 +30,8 @@
     "npm:@avifen/computer-use-linux",
     "../../Work/pi-extensions/packages/pi-audio-input",
     "npm:@howaboua/pi-live-voice",
-    "npm:pi-session-switch"
+    "npm:pi-session-switch",
+    "npm:pi-artifact-cards"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -66,8 +67,9 @@
     "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.28",
     "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.5",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0",
-    "{\"source\":\"../../Work/pi-extensions/packages/pi-stderr-guard\",\"scope\":\"user\"}": "0.1.0",
-    "{\"source\":\"../../Work/pi-extensions/packages/pi-quote-blocks\",\"scope\":\"user\"}": "0.2.4"
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-stderr-guard\",\"scope\":\"user\"}": "0.2.0",
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-quote-blocks\",\"scope\":\"user\"}": "0.2.4",
+    "{\"source\":\"npm:pi-artifact-cards\",\"scope\":\"user\"}": "0.1.0"
   },
   "radiusIntroShown": true,
   "deviceId": "90ec6fb4-6e68-4726-9367-70683ac97469"
