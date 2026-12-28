@@ -11,6 +11,17 @@
         "--storage-state=${HOME}/.config/pi/playwright-auth/storage.json"
       ],
       "requestTimeoutMs": 30000
+    },
+    "playwright-firefox": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.88",
+        "--browser",
+        "firefox",
+        "--headless",
+        "--isolated"
+      ]
     }
   },
   "settings": {
