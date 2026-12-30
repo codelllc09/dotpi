@@ -10,9 +10,6 @@
 !/agent/extensions/
 /agent/extensions/*
 !/agent/extensions/ant-ling-decision.ts
-!/agent/extensions/gondolin-launcher/
-/agent/extensions/gondolin-launcher/*
-!/agent/extensions/gondolin-launcher/index.ts
 !/agent/extensions/stderr-guard/
 /agent/extensions/stderr-guard/**
 !/agent/extensions/stderr-guard/tests/
@@ -41,15 +38,6 @@
 !/agent/bin/
 /agent/bin/*
 !/agent/bin/pi-extedit
-
-# ── gondolin opt-in extension (2026-11-12) ──
-!/agent/extensions-available/
-/agent/extensions-available/*
-!/agent/extensions-available/gondolin/
-/agent/extensions-available/gondolin/*
-!/agent/extensions-available/gondolin/index.ts
-!/agent/extensions-available/gondolin/package.json
-!/agent/extensions-available/gondolin/package-lock.json
 
 # ── portable asset skeletons (2026-11-01) ──
 !/agent/scripts/
