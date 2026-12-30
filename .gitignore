@@ -44,3 +44,9 @@
 !/agent/npm/.gitignore
 !/agent/npm/package.json
 !/agent/npm/package-lock.json
+
+# footer 与自定义 Pi 主题
+!/agent/pi-starship.toml
+!/agent/themes/
+/agent/themes/*
+!/agent/themes/catppuccin-mocha.json

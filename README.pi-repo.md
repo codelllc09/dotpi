@@ -12,6 +12,8 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 | `agent/mcp-adapter.json` | MCP 服务器（playwright、anki） |
 | `agent/models.example.json` | 自定义 provider 模板；真实 `models.json` 含 apiKey，不入库 |
 | `agent/npm/package.json` + `package-lock.json` | npm 包版本锚，pi 启动时按此安装 |
+| `agent/pi-starship.toml` | pi-starship 底栏配置（Catppuccin Powerline） |
+| `agent/themes/catppuccin-mocha.json` | Catppuccin Mocha Pi 主题 |
 | `agent/extensions/ant-ling-decision.ts` | 凭据走 `pi auth login` |
 | `agent/bin/pi-extedit` | Ctrl+G 外部编辑器：WezTerm 右侧分屏开 nvim |
 | `agent/scripts/ssh-run` | 密码走 keyring 的 ssh 包装 |

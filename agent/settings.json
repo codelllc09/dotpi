@@ -1,6 +1,6 @@
 {
   "lastChangelogVersion": "1.12.0",
-  "theme": "dark",
+  "theme": "catppuccin-mocha",
   "defaultProvider": "minimax-cn",
   "defaultModel": "DeepSeek-Flash",
   "markdown": {
@@ -10,7 +10,6 @@
   "packages": [
     "npm:pi-web-access",
     "npm:pi-mcp-adapter",
-    "npm:pi-cc-extensions",
     "npm:@narumitw/pi-usage",
     "npm:pi-copy-reply",
     "npm:pi-session-topics",
@@ -32,7 +31,9 @@
     "npm:pi-session-switch",
     "npm:pi-artifact-cards",
     "../../Work/pi-extensions/packages/pi-tui-md-renderer",
-    "../../Work/pi-extensions/packages/pi-clean-view"
+    "../../Work/pi-extensions/packages/pi-clean-view",
+    "../../Work/pi-extensions/packages/pi-turn-stats",
+    "npm:@narumitw/pi-starship"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -65,13 +66,13 @@
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-model-judge\",\"scope\":\"user\"}": "5.0.0",
     "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.6.1",
-    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.28",
     "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.5",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-img-paste\",\"scope\":\"user\"}": "0.1.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-quote-blocks\",\"scope\":\"user\"}": "0.2.4",
     "{\"source\":\"npm:pi-artifact-cards\",\"scope\":\"user\"}": "0.1.1",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-reply-actions\",\"scope\":\"user\"}": "0.1.0",
-    "{\"source\":\"../../Work/pi-extensions/packages/pi-tui-md-renderer\",\"scope\":\"user\"}": "0.1.0"
+    "{\"source\":\"../../Work/pi-extensions/packages/pi-tui-md-renderer\",\"scope\":\"user\"}": "0.1.0",
+    "{\"source\":\"npm:@narumitw/pi-starship\",\"scope\":\"user\"}": "0.70.7"
   },
   "radiusIntroShown": true,
   "deviceId": "90ec6fb4-6e68-4726-9367-70683ac97469"
