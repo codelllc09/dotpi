@@ -12,8 +12,6 @@ pi 全局配置目录 `~/.pi` 本体即本仓库。只跟踪 `.gitignore` 白名
 | `agent/mcp-adapter.json` | MCP 服务器（playwright、anki） |
 | `agent/models.example.json` | 自定义 provider 模板；真实 `models.json` 含 apiKey，不入库 |
 | `agent/npm/package.json` + `package-lock.json` | npm 包版本锚，pi 启动时按此安装 |
-| [`agent/extensions/stderr-guard/`](agent/extensions/stderr-guard/docs/README.zh-CN.md) | 自动加载，只读检查丢弃标准错误且输出为空时提醒 |
-| [`agent/extensions/write-guard/`](agent/extensions/write-guard/docs/README.zh-CN.md) | 自动加载，防止覆盖未读或已变更的文件 |
 | `agent/extensions/ant-ling-decision.ts` | 凭据走 `pi auth login` |
 | `agent/bin/pi-extedit` | Ctrl+G 外部编辑器：WezTerm 右侧分屏开 nvim |
 | `agent/scripts/ssh-run` | 密码走 keyring 的 ssh 包装 |
