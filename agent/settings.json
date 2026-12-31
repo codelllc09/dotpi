@@ -30,10 +30,10 @@
     "npm:@howaboua/pi-live-voice",
     "npm:pi-session-switch",
     "npm:pi-artifact-cards",
-    "../../Work/pi-extensions/packages/pi-tui-md-renderer",
     "../../Work/pi-extensions/packages/pi-clean-view",
     "../../Work/pi-extensions/packages/pi-turn-stats",
-    "npm:@narumitw/pi-starship"
+    "npm:@narumitw/pi-starship",
+    "npm:pi-tui-md-renderer"
   ],
   "steeringMode": "all",
   "followUpMode": "all",
@@ -60,7 +60,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.73.0",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.75.0",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.2",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
@@ -72,7 +72,8 @@
     "{\"source\":\"npm:pi-artifact-cards\",\"scope\":\"user\"}": "0.1.1",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-reply-actions\",\"scope\":\"user\"}": "0.1.0",
     "{\"source\":\"../../Work/pi-extensions/packages/pi-tui-md-renderer\",\"scope\":\"user\"}": "0.1.0",
-    "{\"source\":\"npm:@narumitw/pi-starship\",\"scope\":\"user\"}": "0.70.7"
+    "{\"source\":\"npm:@narumitw/pi-starship\",\"scope\":\"user\"}": "0.70.8",
+    "{\"source\":\"npm:pi-tui-md-renderer\",\"scope\":\"user\"}": "0.1.1"
   },
   "radiusIntroShown": true,
   "deviceId": "90ec6fb4-6e68-4726-9367-70683ac97469"
